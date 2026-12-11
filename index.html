@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum jQuery Logic</title>
+
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+            margin: 0;
+            padding: 30px 15px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+            margin-bottom: 30px;
+        }
+
+        .box {
+            background: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        h2 {
+            text-align: center;
+            color: #111;
+            margin-top: 18px;
+            margin-bottom: 22px;
+            font-size: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            background: #2864e8;
+            color: white;
+            border: none;
+            padding: 12px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #174bc0;
+        }
+
+        .hasil {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        /* Tampilan EACH */
+        .kotak {
+            display: block;
+            width: 100%;
+            background: #dbeafe;
+            padding: 15px;
+            margin: 8px 0;
+            border-radius: 6px;
+            text-align: left;
+            font-size: 16px;
+        }
+
+        /* Tampilan stok barang */
+        .barang {
+            background: #e5e7eb;
+            padding: 13px;
+            margin: 9px 0;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Praktikum jQuery Logic</h1>
+
+    <!-- SOAL 1: CEK KELULUSAN -->
+    <div class="box">
+
+        <h2>1. Cek Kelulusan Mahasiswa</h2>
+
+        <label>Masukkan Nilai Mahasiswa:</label>
+
+        <input type="number" id="nilai"
+            placeholder="Masukkan nilai 0-100">
+
+        <button id="cekNilai">Cek Nilai</button>
+
+        <p id="hasilNilai" class="hasil"></p>
+
+    </div>
+
+
+    <!-- SOAL 2: PERULANGAN EACH -->
+    <div class="box">
+
+        <h2>2. Perulangan EACH</h2>
+
+        <div class="kotak">Pemrograman Web</div>
+        <div class="kotak">Basis Data</div>
+        <div class="kotak">Sistem Informasi</div>
+        <div class="kotak">Analisis Sistem</div>
+
+        <button id="ubahWarna">Ubah Semua Warna</button>
+
+    </div>
+
+
+    <!-- SOAL 3: CEK STOK BARANG -->
+    <div class="box">
+
+        <h2>3. Cek Stok Barang</h2>
+
+        <div class="barang" data-stok="10">
+            Laptop - Stok: 10
+        </div>
+
+        <div class="barang" data-stok="0">
+            Mouse - Stok: 0
+        </div>
+
+        <div class="barang" data-stok="3">
+            Keyboard - Stok: 3
+        </div>
+
+        <div class="barang" data-stok="7">
+            Monitor - Stok: 7
+        </div>
+
+        <button id="cekStok">Periksa Stok</button>
+
+        <p id="hasilStok" class="hasil"></p>
+
+    </div>
+
+</div>
+
+<!-- Memanggil JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
